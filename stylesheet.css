@@ -1,0 +1,12 @@
+@font-face {
+    font-family: 'Nasalization Free';
+    src: url('NasalizationFree.eot');
+    src: local('Nasalization Free'), local('NasalizationFree'),
+        url('NasalizationFree.eot?#iefix') format('embedded-opentype'),
+        url('NasalizationFree.woff2') format('woff2'),
+        url('NasalizationFree.woff') format('woff'),
+        url('NasalizationFree.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
